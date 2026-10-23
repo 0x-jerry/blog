@@ -28,5 +28,6 @@
   "devDependencies": {
     "@biomejs/biome": "^2.3.6",
     "vitepress": "^1.6.4"
-  }
+  },
+  "workspaces": [".theme"]
 }
