@@ -45,10 +45,10 @@ const url = computed(() => props.href)
 
 <style lang="less" scoped>
 .link {
-  @apply transition-colors;
-  @apply text-bPrimary-6;
-  @apply break-all inline-block;
-  @apply inline-flex;
+  --uno: transition-colors;
+  --uno: text-bPrimary-6;
+  --uno: break-all inline-block;
+  --uno: inline-flex;
   text-decoration: none;
   position: relative;
 
@@ -59,14 +59,14 @@ const url = computed(() => props.href)
 
     width: 0;
     height: 1px;
-    @apply bg-bPrimary-6;
-    @apply transition;
+    --uno: bg-bPrimary-6;
+    --uno: transition;
     transition-property: width;
   }
 
   &.is-active,
   &:hover {
-    @apply text-bPrimary-7;
+    --uno: text-bPrimary-7;
     &::before {
       width: 100%;
     }
@@ -77,11 +77,11 @@ const url = computed(() => props.href)
   }
 
   &.gray {
-    @apply text-bGray-8;
+    --uno: text-bGray-8;
 
     &.is-active,
     &:hover {
-      @apply text-bPrimary-6;
+      --uno: text-bPrimary-6;
       &::before {
         width: 100%;
       }

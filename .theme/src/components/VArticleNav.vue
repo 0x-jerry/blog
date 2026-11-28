@@ -73,13 +73,13 @@ function calcTheLatestAnchor(headers: Header[]): Header | undefined {
 
     width: 1px;
     height: 100%;
-    @apply bg-bGray-2;
+    --uno: bg-bGray-2;
   } 
   
   &::after {
     z-index: 1;
     height: var(--scroll-progress, 0px);
-    @apply bg-bPrimary;
+    --uno: bg-bPrimary;
   }
 }
 </style>

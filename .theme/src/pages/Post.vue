@@ -2,23 +2,35 @@
 import VArticleNav from '@@/components/VArticleNav.vue'
 import VGiscus from '@@/components/VGiscus.vue'
 import VImagePreview from '@@/components/VImagePreviewer.vue'
-import VTitle from '@@/components/VTitle.vue'
+import VPostHeader from '@@/components/VPostHeader.vue'
 import LayoutRightSlot from '@@/layout/components/LayoutRightSlot.vue'
-import { useRoute } from 'vitepress'
+import { useRoute, useRouter } from 'vitepress'
 import { computed, useAttrs } from 'vue'
 
 const attrs = useAttrs()
 
 const route = useRoute()
+const router = useRouter()
 
 const enableComment = computed(() => attrs.comment ?? import.meta.env.PROD)
 
 const headers = computed(() => route.data.headers)
+const date = computed(() => route.data.frontmatter.date)
+const tags = computed(() => (route.data.frontmatter.tags ?? []) as string[])
+
+function back() {
+  router.go('/')
+}
 </script>
 
 <template>
   <div class="v-post">
-    <VTitle :title="route.data.title" show-back></VTitle>
+    <VPostHeader
+      :title="route.data.title"
+      :date="date"
+      :tags="tags"
+      @back="back"
+    />
 
     <VImagePreview selector="img">
       <div class="flex mt-4">
@@ -52,7 +64,7 @@ const headers = computed(() => route.data.headers)
 
 <style lang="less" scoped>
 .post-nav {
-  @apply hidden xl:block;
+  --uno: hidden xl:block;
 
   position: fixed;
   top: 50%;

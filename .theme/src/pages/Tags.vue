@@ -66,6 +66,6 @@ function selectTag(tag: string) {
 
 <style lang="less" scoped>
 .is-selected {
-  @apply border-bPrimary-4 bg-bPrimary-1;
+  --uno: border-bPrimary-4 bg-bPrimary-1;
 }
 </style>

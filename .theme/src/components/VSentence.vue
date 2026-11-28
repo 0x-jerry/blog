@@ -39,7 +39,7 @@ const from = computed(() => {
 
 <style lang="less" scoped>
 .dot {
-  @apply block animate-bounce;
+  --uno: block animate-bounce;
 
   &:nth-child(1n) {
     animation-delay: 0ms;

@@ -77,7 +77,7 @@ watch(
 .v-search-input {
 
   &:focus {
-    @apply border-blue-4;
+    --uno: border-blue-4;
     outline: none;
   }
 }

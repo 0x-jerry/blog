@@ -17,6 +17,6 @@ const count = ref(0)
 
 <style lang="less" scoped>
 .btn {
-  @apply shadow px-5 mx-3 py-1;
+  --uno: shadow px-5 mx-3 py-1;
 }
 </style>

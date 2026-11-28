@@ -339,7 +339,7 @@ function handleContentClick(e: MouseEvent) {
   opacity: 0;
   flex-direction: column;
 
-  @apply transition;
+  --uno: transition;
 
   &.is-visible {
     display: flex;
@@ -369,13 +369,13 @@ function handleContentClick(e: MouseEvent) {
   }
 
   .icon-btn {
-    @apply hover:bg-bGray-9 w-8 aspect-ratio-square rounded transition cursor-pointer flex items-center justify-center;
+    --uno: hover:bg-bGray-9 w-8 aspect-ratio-square rounded transition cursor-pointer flex items-center justify-center;
 
     &.is-disabled {
       opacity: 0.5;
       cursor: not-allowed;
 
-      @apply bg-bGray-9;
+      --uno: bg-bGray-9;
     }
   }
 

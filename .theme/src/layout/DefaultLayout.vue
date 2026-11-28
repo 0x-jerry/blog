@@ -60,7 +60,7 @@ import LayoutHeader from './components/LayoutHeader.vue'
     top: 0;
     margin-right: 2rem;
 
-    @apply transition;
+    --uno: transition;
     transform: translate(calc(-100% - 2rem), -40px);
     opacity: 0.05;
     filter: blur(2px) grayscale(1);

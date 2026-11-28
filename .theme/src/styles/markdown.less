@@ -9,7 +9,7 @@
     cursor: pointer;
 
     img {
-      @apply shadow;
+      --uno: shadow;
 
       max-width: 100%;
 
@@ -21,10 +21,10 @@
 
     figcaption {
       margin-top: 0.5rem;
-      @apply text-bGray-5;
+      --uno: text-bGray-5;
 
       a {
-        @apply text-bGray-5;
+        --uno: text-bGray-5;
       }
     }
   }
@@ -33,10 +33,10 @@
     border-block-end: 0px solid transparent;
     padding-block-end: 0px;
 
-    @apply transition-colors;
-    @apply text-bPrimary-6 hover:text-bPrimary-7;
-    @apply break-all inline-block;
-    @apply inline-flex;
+    --uno: transition-colors;
+    --uno: text-bPrimary-6 hover:text-bPrimary-7;
+    --uno: break-all inline-block;
+    --uno: inline-flex;
     text-decoration: none;
     position: relative;
 
@@ -49,8 +49,8 @@
 
       width: 0;
       height: 1px;
-      @apply bg-bPrimary-7;
-      @apply transition;
+      --uno: bg-bPrimary-7;
+      --uno: transition;
       transition-property: width;
     }
 
@@ -65,7 +65,7 @@
   }
 
   s {
-    @apply c-bGray-4;
+    --uno: c-bGray-4;
   }
 
   code {
@@ -86,14 +86,14 @@
     scroll-margin-top: 40px;
 
     &:target {
-      @apply c-bPrimary-6;
+      --uno: c-bPrimary-6;
     }
 
     .header-anchor {
       &::after {
         content: '#';
         opacity: 0;
-        @apply transition;
+        --uno: transition;
         transition-property: opacity;
       }
     }
@@ -109,24 +109,24 @@
     border-radius: 16px;
     padding: 16px;
     margin: 16px 0;
-    @apply bg-bGray-1;
+    --uno: bg-bGray-1;
 
     .custom-block-title {
       margin-bottom: 8px;
       font-weight: bolder;
-      @apply text-base;
+      --uno: text-base;
     }
 
     p {
       margin: 0;
-      @apply text-sm;
+      --uno: text-sm;
     }
 
     &.tip {
-      @apply bg-bGray-1;
+      --uno: bg-bGray-1;
 
       .custom-block-title {
-        @apply text-bGray-7;
+        --uno: text-bGray-7;
       }
     }
   }
@@ -137,7 +137,7 @@ div[class*='language-'] {
   background: var(--code-bg-color);
   margin: 2rem 0;
 
-  @apply rounded-lg;
+  --uno: rounded-lg;
 
   pre {
     font-size: 16px;
@@ -169,12 +169,12 @@ div[class*='language-'] {
     right: 1.5rem;
     transform: translateY(-100%);
 
-    @apply font-mono font-bold;
+    --uno: font-mono font-bold;
     background: var(--code-bg-color);
 
     padding: 2px 1.5rem;
 
-    @apply rounded-lg;
+    --uno: rounded-lg;
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
   }
