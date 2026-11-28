@@ -22,7 +22,7 @@ const articles = computed(() =>
   <div class="description">
     <Content></Content>
   </div>
-  <div class="flex-(~ col) gap-2">
+  <div class="flex-(~ col) gap-2 px-2">
     <template v-for="o in articles" :key="o.data.title">
       <VExcerpt v-bind="o.data" :href="o.url"> </VExcerpt>
     </template>

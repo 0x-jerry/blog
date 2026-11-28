@@ -32,16 +32,14 @@ const publishDate = computed(() =>
     class="relative overflow-hidden border-(0 b solid bGray-1) bg-white px-4 mt-4"
   >
     <div class="flex items-center gap-2">
-      <button
-        type="button"
-        class="inline-flex items-center gap-2 rounded-full border border-bGray-1 px-3 py-1.5 text-sm text-bGray-5 transition hover:border-bPrimary-2 hover:text-bPrimary-6"
-        @click="emit('back')"
-      >
-        <i class="i-carbon-arrow-left text-base"></i>
-      </button>
+      <a class="cursor-pointer flex" @click="emit('back')">
+        <span class="inline-flex text-lg bg-bGray-100 p-1 rounded">
+          <i class="i-carbon-arrow-left"></i>
+        </span>
+      </a>
   
       <h1
-        class="text-2xl font-semibold leading-tight tracking-tight text-bGray-8 break-words xl:text-4xl my-1 xl:my-4"
+        class="text-2xl font-semibold leading-tight tracking-tight text-bGray-8 break-words xl:text-2xl my-0"
       >
         {{ title }}
       </h1>
@@ -49,7 +47,7 @@ const publishDate = computed(() =>
 
     <div
       v-if="publishDate || tags.length"
-      class="flex flex-wrap items-center gap-x-5 gap-y-3"
+      class="flex flex-wrap items-center gap-x-5 gap-y-3 py-4"
     >
       <time
         v-if="publishDate"
@@ -60,7 +58,7 @@ const publishDate = computed(() =>
         {{ publishDate }}
       </time>
 
-      <ul
+      <div
         v-if="tags.length"
         class="flex flex-wrap items-center gap-2 p-0"
         :aria-label="t('menu.title.tags')"
@@ -70,7 +68,7 @@ const publishDate = computed(() =>
             {{ tag }}
           </VTag>
         </li>
-      </ul>
+      </div>
     </div>
   </header>
 </template>
