@@ -20,7 +20,7 @@
     },
     "./config": {
       "types": "./config.d.ts",
-      "default": "./dist/config.js"
+      "default": "./dist/config.mjs"
     }
   },
   "publishConfig": {
@@ -28,7 +28,7 @@
     "registry": "https://registry.npmjs.org"
   },
   "scripts": {
-    "build": "tsup",
+    "build": "tsdown",
     "release": "x-release",
     "dev": "tsdown --watch vitepress"
   },

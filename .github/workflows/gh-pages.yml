@@ -11,5 +11,5 @@ jobs:
     permissions:
       contents: write
     with:
-      build-cmd: bun run build
+      build-cmd: bun run build:theme && bun run build
       upload-folder: .vitepress/dist
