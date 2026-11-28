@@ -22,6 +22,8 @@
     "preview": "vitepress preview"
   },
   "dependencies": {
+    "@iconify-json/carbon": "^1.2.30",
+    "@iconify-json/logos": "^1.2.21",
     "@0x-jerry/vitepress-theme-blog": "workspace:*",
     "@vueuse/core": "^15.1.0",
     "vue": "^3.5.46"

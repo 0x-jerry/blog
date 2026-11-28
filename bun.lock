@@ -6,6 +6,8 @@
       "name": "my-blog",
       "dependencies": {
         "@0x-jerry/vitepress-theme-blog": "workspace:*",
+        "@iconify-json/carbon": "^1.2.30",
+        "@iconify-json/logos": "^1.2.21",
         "@vueuse/core": "^15.1.0",
         "vue": "^3.5.46",
       },
