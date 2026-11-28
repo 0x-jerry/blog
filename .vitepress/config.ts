@@ -1,9 +1,9 @@
 import type { ThemeOption } from '@0x-jerry/vitepress-theme-blog'
-import { defineConfigWithTheme } from 'vitepress'
-import createBaseConfig from '@0x-jerry/vitepress-theme-blog/config'
+import { defineConfig } from 'vitepress'
+import createBaseConfig from '../.theme/vitepress/config'
 
 export default async () => {
-  const conf = defineConfigWithTheme<ThemeOption>({
+  const conf = defineConfig<ThemeOption>({
     extends: await createBaseConfig({
       rss: {
         copyright: '',
