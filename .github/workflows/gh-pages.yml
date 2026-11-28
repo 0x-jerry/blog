@@ -1,35 +1,15 @@
-name: github pages
+name: GH Pages
 
 on:
   push:
     branches:
       - main
 
-concurrency:
-  group: pages
-
 jobs:
   deploy:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-        with:
-          version: latest
-
-      - name: Use Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: lts/*
-          cache: "pnpm"
-
-      - run: pnpm i
-      - run: pnpm run build:theme
-      - run: pnpm run build
-
-      - name: deploy
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: .vitepress/dist
-          force_orphan: true
+    uses: 0x-jerry/workflows/.github/workflows/gh-pages.yml@main
+    permissions:
+      contents: write
+    with:
+      build-cmd: bun run build
+      upload-folder: .vitepress/dist
