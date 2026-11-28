@@ -19,7 +19,6 @@
       "default": "./src/index.ts"
     },
     "./config": {
-      "types": "./config.d.ts",
       "default": "./dist/config.mjs"
     }
   },
@@ -76,7 +75,6 @@
     "@types/node": "^26.6.11",
     "@types/nprogress": "^0.2.3",
     "tsdown": "^0.23.7",
-    "tsup": "^9.0.0",
     "typescript": "npm:typescript-native-bridge@v6.0.3-bridge.19.tsgo.7.0.2"
   }
 }

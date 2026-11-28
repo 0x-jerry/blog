@@ -1,6 +1,6 @@
 import type { ThemeOption } from '@0x-jerry/vitepress-theme-blog'
 import { defineConfigWithTheme } from 'vitepress'
-import createBaseConfig from '../.theme/vitepress/config'
+import createBaseConfig from '@0x-jerry/vitepress-theme-blog/config'
 
 export default async () => {
   const conf = defineConfigWithTheme<ThemeOption>({
