@@ -9,7 +9,7 @@ import VSentence from './VSentence.vue'
   >
     <img
       class="block object-cover w-full h-full"
-      src="https://0x-jerry.icu/api/img"
+      src="https://api.0x-jerry.icu/api/img"
     />
     <div
       class="w-full h-full absolute top-0 left-0 flex items-center justify-center"
