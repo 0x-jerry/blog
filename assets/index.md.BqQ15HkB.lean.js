@@ -1,0 +1,1 @@
+import{G as e,P as t,t as n}from"./chunks/framework.BLFhVh1d.js";var r=JSON.parse(`{"title":"","description":"","frontmatter":{"read":{"text":"0 min read","minutes":0,"time":0,"words":0}},"headers":[],"relativePath":"index.md","filePath":"index.md"}`),i={name:`index.md`};function a(n,r,i,a,o,s){return e(),t(`div`)}var o=n(i,[[`render`,a]]);export{r as __pageData,o as default};
